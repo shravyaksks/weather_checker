@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+        <h1><center>Search History</center></h1>
+
+<div class="container">
+    {% if history %}
+        <table>
+            <tr><th>City</th><th>Temperature (°C)</th><th>Condition</th><th>Humidity (%)</th></tr>
+            {% for h in history %}
+            <tr>
+                <td>{{ h.city }}</td>
+                <td>{{ h.temp }}</td>
+                <td>{{ h.condition }}</td>
+                <td>{{ h.humidity }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>No history yet.</p>
+    {% endif %}
+    <p><a href="{{ url_for('weather') }}">Back to Weather App</a></p>
+</div>
+</body>
+</html>

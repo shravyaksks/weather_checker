@@ -1,0 +1,56 @@
+[
+    {
+        "city": "Saugor",
+        "temp": 22.8,
+        "condition": "clear sky",
+        "humidity": 22
+    },
+    {
+        "city": "Sirsi",
+        "temp": 21.25,
+        "condition": "clear sky",
+        "humidity": 44
+    },
+    {
+        "city": "Bengaluru",
+        "temp": 26.01,
+        "condition": "scattered clouds",
+        "humidity": 38
+    },
+    {
+        "city": "Mangalore",
+        "temp": 28.48,
+        "condition": "clear sky",
+        "humidity": 74
+    },
+    {
+        "city": "New York",
+        "temp": 1.79,
+        "condition": "few clouds",
+        "humidity": 74
+    },
+    {
+        "city": "Dubai",
+        "temp": 26.99,
+        "condition": "clear sky",
+        "humidity": 32
+    },
+    {
+        "city": "Saugor",
+        "temp": 27.51,
+        "condition": "clear sky",
+        "humidity": 16
+    },
+    {
+        "city": "Shimoga",
+        "temp": 26.7,
+        "condition": "clear sky",
+        "humidity": 33
+    },
+    {
+        "city": "Bengaluru",
+        "temp": 22.94,
+        "condition": "scattered clouds",
+        "humidity": 58
+    }
+]
