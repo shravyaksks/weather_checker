@@ -35,7 +35,8 @@ def weather():
                 "city": data.get("name", city),
                 "temp": data["main"]["temp"],
                 "condition": data["weather"][0]["description"],
-                "humidity": data["main"]["humidity"]
+                "humidity": data["main"]["humidity"],
+                "wind": data["wind"]["speed"]  # <--- Add this
             }
             history = load_history()
             history.append(result)
